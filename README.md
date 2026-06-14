@@ -16,3 +16,7 @@ This repo tracks projects, scripts, and notes created while working with Claude 
 
 - [Claude Code docs](https://docs.anthropic.com/claude-code)
 - [Report an issue](https://github.com/anthropics/claude-code/issues)
+
+## License
+
+MIT
